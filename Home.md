@@ -1,1 +1,1 @@
-Welcome to the artifacts-credprovider wiki!
+Welcome to the artifacts-credprovider wiki.
